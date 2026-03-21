@@ -1,6 +1,6 @@
-default:
-	git pull
-	ansible-playbook -i ${COMPONENT}-dev.tek-nik.com, -e ansible_user=ec2-user -e ansible_password=DevOps321 main.yml -e "COMPONENT=${COMPONENT}"
+# default:
+# 	git pull
+# 	ansible-playbook -i ${COMPONENT}-dev.tek-nik.com, -e ansible_user=ec2-user -e ansible_password=DevOps321 main.yml -e "COMPONENT=${COMPONENT}"
 
 all: frontend postgres auth-service portfolio-service analytics-service
 
