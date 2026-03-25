@@ -34,4 +34,4 @@
   ansible.builtin.systemd_service:
     name: nginx
     enabled: true
-    state: restarted
+    state: started
